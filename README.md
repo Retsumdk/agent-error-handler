@@ -1,22 +1,7 @@
 # agent-error-handler
 
-> A complete, tested utility for canonical hashing and digesting of JSON values.
+[![Build Status](https://github.com/Retsumdk/agent-error-handler/workflows/CI/badge.svg)](https://github.com/Retsumdk/agent-error-handler/actions)
+[![TypeScript](https://img.shields.io/badge/typescript-3178C6-blue.svg)](https://www.typescriptlang.org/)
+[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-A complete, tested building block for the Retsumdk ecosystem. Small surface, explicit behavior, zero hidden state — reviewed in minutes, trusted in production.
-
-## Features
-
-- Deterministic, stable normalization of JSON-serializable input
-- SHA-256 digesting over a canonical form
-- Structured, validated result shape with a passing test suite
-
-## Getting started
-
-```bash
-pip install -r requirements.txt
-pytest -q
-```
-
-## License
-
-[MIT](LICENSE) © Retsumdk
+Robust error handling and retry logic for AI agents. Implements exponential backoff, circuit breaker patterns, and graceful degradation strategies.
